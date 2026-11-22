@@ -31,7 +31,6 @@ export const HomeHero: React.FC = () => (
     </div>
     <div className="home-hero__bio">
       <RichField store="home" storeKey="bio" html={home.bio} uploadDir="home" className="bio" placement="hero" />
-      <RichField store="home" storeKey="themes" html={home.themes} uploadDir="home" className="bio home-hero__themes" placement="hero" />
     </div>
     <div className="home-hero__side">
       <img
