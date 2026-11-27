@@ -107,6 +107,7 @@ function main() {
     '/',
     '/research',
     '/blog',
+    '/extracurricular-activities',
     ...projectSlugs.map((slug) => `/projects/${slug}`),
     ...publicationSlugs.map((slug) => `/publications/${slug}`),
   ];

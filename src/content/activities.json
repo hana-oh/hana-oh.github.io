@@ -1,0 +1,152 @@
+[
+  {
+    "id": "shanum",
+    "title": "SHANUM Multicultural Society for Social Responsibility",
+    "role": "Member",
+    "org": "SNU Institute for Global Social Responsibility",
+    "date": "May 2026 – Present",
+    "description": "Mentor multicultural elementary students in SNU’s social responsibility program, where international and domestic students run community projects; introduce Korean culture through traditional drama plays.",
+    "links": [
+      {
+        "label": "SHANUM",
+        "url": "https://snusr.snu.ac.kr/en/program/shanum-multicultural-society"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/pictures/activities/shanum/gwanak-program.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/shanum/booth-wheel.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/shanum/booth.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/shanum/preparing.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/community/shanum-plogging-forest.webp",
+        "w": 1400,
+        "h": 933
+      }
+    ]
+  },
+  {
+    "id": "snu-silicon-valley",
+    "title": "SNU in Silicon Valley Program",
+    "role": "Member",
+    "org": "Seoul National University × UC Berkeley",
+    "date": "Summer 2024",
+    "description": "Selected for the 2024 cohort of 22 students; proposed an AI-driven ovarian health diagnostic service built on an image segmentation model.",
+    "highlights": [
+      "Honorable Mention, SWPP essay contest"
+    ],
+    "links": [
+      {
+        "label": "Program",
+        "url": "https://cse.snu.ac.kr/community/notice/22926"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/pictures/activities/silicon-valley/startup-world-cup.webp",
+        "w": 1050,
+        "h": 1400
+      },
+      {
+        "src": "/pictures/blog/2024-summer-silicon-valley/patents-session.jpeg",
+        "w": 602,
+        "h": 282
+      }
+    ]
+  },
+  {
+    "id": "sparcs-hackathon",
+    "title": "SPARCS Service Hackathon 2024",
+    "url": "https://sparcs.org",
+    "role": "Developer",
+    "org": "KAIST",
+    "date": "Feb 2024",
+    "description": "Led design of a voice-based conversational LLM service that guides older adults through autobiographical reflection on pivotal life changes, and built its speech-to-text (STT) and text-to-speech (TTS) pipelines.",
+    "highlights": [
+      "2nd Place (KAIST President's Award)"
+    ],
+    "photos": [
+      {
+        "src": "/pictures/activities/sparcs/group.webp",
+        "w": 1400,
+        "h": 1050
+      },
+      {
+        "src": "/pictures/activities/sparcs/award.webp",
+        "w": 1400,
+        "h": 653
+      },
+      {
+        "src": "/pictures/activities/sparcs/team.webp",
+        "w": 1400,
+        "h": 788
+      },
+      {
+        "src": "/pictures/blog/2024-midyear-wrap-up/sparcs-livrecord.webp",
+        "w": 1672,
+        "h": 941
+      },
+      {
+        "src": "/pictures/blog/2024-midyear-wrap-up/sparcs-demo.jpg",
+        "w": 773,
+        "h": 435
+      }
+    ]
+  },
+  {
+    "id": "pku-ace",
+    "title": "ACE Summer Intensive Program",
+    "role": "Member",
+    "org": "CAMPUS Asia (ACE), Yuanpei College, Peking University",
+    "date": "Jul – Aug 2023",
+    "description": "One of the eight members selected for the program; studied cross-cultural knowledge systems with PKU, NUS, and SNU peers.",
+    "links": [
+      {
+        "label": "News",
+        "url": "https://regional.chinadaily.com.cn/ezhejiang/shaoxing/2023-08/18/c_911914.htm"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/pictures/activities/ace/group.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/ace/presentation.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/ace/lecture.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/ace/shaoxing.webp",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/pictures/activities/ace/certificate.webp",
+        "w": 1400,
+        "h": 933
+      }
+    ]
+  }
+]

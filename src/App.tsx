@@ -5,6 +5,7 @@ import SeoHead from './SeoHead';
 import NewPortfolio from './newui/NewPortfolio';
 import PublicationPage from './pages/PublicationPage';
 import ProjectPage from './pages/ProjectPage';
+import ActivitiesPage from './pages/ActivitiesPage';
 
 // Under `npm start` the page editor (floating toolbar + editable fields) wraps
 // every route; the built site never includes it.
@@ -23,6 +24,7 @@ const App: React.FC = () => {
       <Route path="/blog/*" element={<Navigate to="/" replace />} />
       <Route path="/publications/:slug" element={<PublicationPage />} />
       <Route path="/projects/:slug" element={<ProjectPage />} />
+      <Route path="/extracurricular-activities" element={<ActivitiesPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

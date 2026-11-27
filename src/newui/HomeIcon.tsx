@@ -2,7 +2,7 @@ import React from 'react';
 import type { IconType } from 'react-icons';
 import {
   FaChalkboardTeacher, FaEnvelope, FaGithub, FaGraduationCap, FaLinkedin,
-  FaMicrophone, FaPlane, FaRegFileAlt, FaTrophy, FaUniversity,
+  FaMicrophone, FaPlane, FaRegFileAlt, FaTrophy, FaUniversity, FaUsers,
 } from 'react-icons/fa';
 import { SiGooglescholar } from 'react-icons/si';
 
@@ -20,6 +20,7 @@ const ICONS: Record<string, IconType> = {
   'graduate-school': FaUniversity,
   graduation: FaGraduationCap,
   travel: FaPlane,
+  activity: FaUsers,
 };
 
 const HomeIcon: React.FC<{ name: string; className?: string }> = ({ name, className = 'home-icon' }) => {

@@ -1,5 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import home from '../content/home.json';
+import activities from '../content/activities.json';
 import PlainField from './PlainField';
 import RichField from './RichField';
 import HomeIcon from './HomeIcon';
@@ -57,6 +59,25 @@ export const SideSections: React.FC = () => (
             <span>
               <span className="home-side-list__date">{item.year}</span>
               {item.text}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section className="home-sec" data-analytics-section="home_activities">
+      <div className="home-sec__head">
+        <h2 className="home-sec__heading">Activities</h2>
+        <Link to="/extracurricular-activities" className="home-sec__more" data-analytics-event="nav_click" data-analytics-label="All activities" data-analytics-placement="home_activities">
+          All &rarr;
+        </Link>
+      </div>
+      <ul className="home-side-list">
+        {activities.slice(0, 3).map(item => (
+          <li key={item.id}>
+            <HomeIcon name="activity" className="home-side-list__icon" />
+            <span>
+              <span className="home-side-list__date">{item.date}</span>
+              <Link to={`/extracurricular-activities#${item.id}`} className="home-side-list__link">{item.title}</Link>
             </span>
           </li>
         ))}
