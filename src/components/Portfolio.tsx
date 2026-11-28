@@ -36,7 +36,7 @@ const Portfolio: React.FC = () => {
           <a href={`${process.env.PUBLIC_URL}/HanaOh_CV.pdf`} target="_blank" rel="noopener noreferrer">
             <HiDocument className="icon" />
           </a>
-          <a href="https://github.com/hanaisreal" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/hana-oh" target="_blank" rel="noopener noreferrer">
             <FaGithub className="icon" />
           </a>
           <a href="https://linkedin.com/in/hana-oh-921945290/" target="_blank" rel="noopener noreferrer">

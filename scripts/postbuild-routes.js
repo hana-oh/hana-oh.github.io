@@ -3,7 +3,7 @@ const path = require('path');
 
 const BUILD_DIR = path.join(__dirname, '..', 'build');
 const INDEX_HTML = path.join(BUILD_DIR, 'index.html');
-const ROOT_URL = 'https://hanaisreal.github.io';
+const ROOT_URL = 'https://hana-oh.github.io';
 
 function extractEntries(relativePath) {
   const source = fs.readFileSync(path.join(__dirname, '..', relativePath), 'utf8');

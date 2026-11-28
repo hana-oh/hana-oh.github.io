@@ -5,7 +5,7 @@ import { getPublicationBySlug } from './components/data/publicationsData';
 import { getPostById } from './components/data/blogData';
 
 const SITE_NAME = 'Hana Oh';
-const SITE_URL = 'https://hanaisreal.github.io';
+const SITE_URL = 'https://hana-oh.github.io';
 const DEFAULT_IMAGE = `${SITE_URL}/pictures/profile_main.png`;
 const DEFAULT_ROBOTS = 'index,follow,max-image-preview:large';
 
@@ -125,7 +125,7 @@ function getSeoConfig(pathname: string): SeoConfig {
             name: 'Seoul National University',
           },
           sameAs: [
-            'https://github.com/hanaisreal',
+            'https://github.com/hana-oh',
             'https://linkedin.com/in/hana-oh-921945290/',
           ],
           knowsAbout: [

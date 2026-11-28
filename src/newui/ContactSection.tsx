@@ -3,7 +3,7 @@ import React from 'react';
 const links = [
   { label: 'hana2001@snu.ac.kr', href: 'mailto:hana2001@snu.ac.kr' },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/hana-oh-921945290/' },
-  { label: 'GitHub', href: 'https://github.com/hanaisreal' },
+  { label: 'GitHub', href: 'https://github.com/hana-oh' },
 ];
 
 const ContactSection: React.FC = () => (

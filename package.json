@@ -2,7 +2,7 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://hanaisreal.github.io",
+  "homepage": "https://hana-oh.github.io",
   "dependencies": {
     "@chenglou/pretext": "^0.0.6",
     "@react-spring/parallax": "^9.7.5",
