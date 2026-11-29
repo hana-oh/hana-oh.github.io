@@ -2,65 +2,26 @@ import React from 'react';
 import { Link, useParams, useNavigate } from 'react-router-dom';
 import { BibtexBlock, PaperHero } from '../newui/PaperHero';
 import AuthorList from '../newui/AuthorList';
-import RichField from '../newui/RichField';
-import { narrativeToHtml, storyToHtml } from '../newui/markdown';
-import publicationHtml from '../content/publications.json';
-import { mediaFirst } from '../newui/storyOrder';
+import OverviewFigure, { type OverviewFigureData } from '../newui/OverviewFigure';
 import {
   getPublicationBySlug,
   publications,
-  type PublicationStoryBlock,
+  type Publication,
 } from '../components/data/publicationsData';
 import '../newui/newPortfolio.css';
 
-const IS_DEV = process.env.NODE_ENV === 'development';
-const savedHtml = publicationHtml as Record<string, string>;
 
 
-function renderStoryBlock(block: PublicationStoryBlock, index: number) {
-  if (block.type === 'paragraph') {
-    return <p key={index} style={{ order: index }}>{block.text}</p>;
-  }
-
-  if (block.type === 'figure') {
-    return (
-      <figure
-        key={index} style={{ order: index }}
-        className={`pub-page__figure${block.figure.variant === 'narrow' ? ' pub-page__figure--narrow' : ''}`}
-      >
-        <img
-          src={block.figure.src}
-          alt={block.figure.alt}
-          className="pub-page__story-img"
-          loading="lazy"
-        />
-        {block.figure.caption && (
-          <figcaption className="pub-page__figcaption">{block.figure.caption}</figcaption>
-        )}
-      </figure>
-    );
-  }
-
-  return (
-    <div key={index} style={{ order: index }} className="pub-page__figure-row">
-      {block.figures.map((figure, figureIndex) => (
-        <figure
-          key={`${index}-${figureIndex}`}
-          className={`pub-page__figure${figure.variant === 'narrow' ? ' pub-page__figure--narrow' : ''}`}
-        >
-          <img
-            src={figure.src}
-            alt={figure.alt}
-            className="pub-page__story-img"
-            loading="lazy"
-          />
-          {figure.caption && (
-            <figcaption className="pub-page__figcaption">{figure.caption}</figcaption>
-          )}
-        </figure>
-      ))}
-    </div>
-  );
+// The page shows one figure beside the abstract: the paper's main image
+// (pub.image) with its detailed caption (pub.figureCaption).
+function mainFigure(pub: Publication): OverviewFigureData | null {
+  const blocks = pub.storyBlocks ?? [];
+  const figures = blocks.flatMap(b => (b.type === 'figure' ? [b.figure] : b.type === 'figure-row' ? b.figures : []));
+  const src = pub.image ?? figures[0]?.src;
+  if (!src) return null;
+  const block = figures.find(f => f.src === src);
+  const caption = pub.figureCaption ?? block?.caption;
+  return { src, alt: block?.alt ?? caption ?? pub.title, caption };
 }
 
 const PublicationPage: React.FC = () => {
@@ -80,10 +41,11 @@ const PublicationPage: React.FC = () => {
   }
 
   const others = publications.filter(p => p.slug !== pub.slug).slice(0, 2);
+  const figure = mainFigure(pub);
 
   return (
     <div>
-      <div className="page page--publication page--paper">
+      <div className="page page--publication page--paper page--paper-concise">
         <Link
           to="/"
           className="essay-post__back"
@@ -97,47 +59,16 @@ const PublicationPage: React.FC = () => {
         {/* No related blog post link while the blog is hidden. */}
         <PaperHero pub={pub} />
 
+        <div className="paper-overview">
+          <section className="paper-overview__text" data-analytics-section="publication_abstract">
+            <h2 className="paper-section__title">Abstract</h2>
+            <p className="paper-abstract">{pub.abstract}</p>
+          </section>
+          {figure && <OverviewFigure figure={figure} itemId={pub.slug} placement="publication_detail" />}
+        </div>
+
         {pub.video && (
           <video className="paper-video" src={pub.video} poster={pub.cardPoster} controls playsInline preload="metadata" />
-        )}
-
-        <section className="paper-section" data-analytics-section="publication_abstract">
-          <h2 className="paper-section__title">Abstract</h2>
-          <p className="paper-abstract">{pub.abstract}</p>
-        </section>
-
-        {/* Once saved from the editor (src/content/publications.json) the story is
-            rich HTML; until then the built site keeps the block layout below. */}
-        {savedHtml[pub.slug] || IS_DEV ? (
-          <RichField
-            store="publications"
-            storeKey={pub.slug}
-            html={savedHtml[pub.slug] ?? (pub.storyBlocks ? storyToHtml(pub.storyBlocks, { inline: true }) : narrativeToHtml(pub.narrative))}
-            uploadDir={`publications/${pub.slug}`}
-            className="essay-post__rich pub-page__rich"
-            placement="publication_detail"
-          />
-        ) : pub.storyBlocks ? (
-          <div className="pub-page__story" data-analytics-section="publication_narrative">
-            {mediaFirst(pub.storyBlocks).map(({ block, index }) => renderStoryBlock(block, index))}
-          </div>
-        ) : (
-          <div className="pub-page__narrative" data-analytics-section="publication_narrative">
-            {pub.narrative.split('\n\n').map((para, i) => (
-              <p key={i}>{para}</p>
-            ))}
-          </div>
-        )}
-
-        {pub.contributions.length > 0 && (
-          <section className="paper-section" data-analytics-section="publication_contributions">
-            <h2 className="paper-section__title">Contributions</h2>
-            <ul className="pub-page__contrib-list">
-              {pub.contributions.map((c, i) => (
-                <li key={i}>{c}</li>
-              ))}
-            </ul>
-          </section>
         )}
 
         <BibtexBlock bibtex={pub.bibtex} />

@@ -45,6 +45,7 @@ export interface Publication {
   contributions: string[];
   links?: PublicationLink[];
   image?: string;
+  figureCaption?: string; // detailed caption for `image`, shown beside the abstract on the detail page
   thumb?: string;          // 16:10 list thumbnail
   cardVideo?: string;      // muted looping clip shown in place of the card and list thumbnail
   cardPoster?: string;     // still shown before a video plays
@@ -108,6 +109,7 @@ export const publications: Publication[] = [
     video: `${BASE}/videos/tonecanvas.mp4`,
     cardPoster: `${BASE}/pictures/publications/tonecanvas/tonecanvas-video-poster.jpg`,
     image: `${BASE}/pictures/publications/tonecanvas/tonecanvas-teaser.png`,
+    figureCaption: "ToneCanvas's interface. (A) Watercolor overlays keep each character's tone visible on the manuscript. Writers sample a passage's tone with the Spoid (A1), apply a tone with the Brush (A2) and accept or reject the suggested rewrite, and use the Stamp (A3) to review a character's names and aliases across the draft. (B) The Tone Palette adjusts individual tone dimensions, such as cold–warm and indirect–direct, with a Tone Slider (B1), previews the rewrite live (B2), and saves a tone as a reusable Tone Chip (B3). (C) Character Layers open Focus Mode on one character's dialogue (C1), alongside an editable character brief with voice notes (C2) and the character's saved Tone Chips (C3).",
     storyBlocks: [
       {
         type: 'paragraph',
@@ -198,6 +200,7 @@ export const publications: Publication[] = [
     video: `${BASE}/videos/deepaware.mp4`,
     cardPoster: `${BASE}/pictures/publications/deepaware/deepaware-video-poster.jpg`,
     image: `${BASE}/pictures/publications/deepaware/deepaware-flow.png`,
+    figureCaption: "DeepAware's learning flow. During onboarding, learners upload a face photo and record their voice to create an animated, self-resembling character. Each module then moves through five steps: (1) a concept introduction, (2) real-world deepfake examples, (3) a self-relevant simulation that places the learner's own face and voice in a scenario, here a fake news story about winning the lottery, (4) coping strategies for spotting deepfakes, and (5) a review quiz.",
     storyBlocks: [
       {
         type: 'paragraph',
@@ -322,6 +325,7 @@ export const publications: Publication[] = [
     ],
     thumb: `${BASE}/pictures/publications/when-scaffolding-breaks/writeaid-system.png`,
     image: `${BASE}/pictures/publications/when-scaffolding-breaks/writeaid-system.png`,
+    figureCaption: "WriteAid's classroom interface. (A) Today's learning objectives list the target grammar and the content the essay must include. (B) Students write their essay in the workspace. (C) Four tabs provide AI support for the task: a sample essay, sentence construction (Write with AI), questions about words and grammar concepts, and grammar checking. Here, a student writes part of a sentence in Korean, and the AI guides them step by step (instructing) instead of writing the sentence for them.",
     storyBlocks: [
       {
         type: 'paragraph',

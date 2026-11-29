@@ -35,6 +35,7 @@ export interface Project {
   tags: string[];
   duration?: string;
   image?: string;
+  figureCaption?: string; // detailed caption for `image`, shown beside the abstract on the detail page
   thumb?: string;          // 16:10 list thumbnail
   links?: ProjectLink[];
   storyBlocks?: ProjectStoryBlock[];
@@ -56,6 +57,7 @@ export const projects: Project[] = [
     thumb: `${BASE}/pictures/thumbs/medsam-viewer.jpg`,
     duration: "Mar 2024 – Jun 2024",
     image: `${BASE}/pictures/infinitt healthcare.png`,
+    figureCaption: "The MedSAM viewer showing axial, sagittal, and coronal views of an abdominal CT scan. Left: the user draws a bounding box around the target on an axial slice, and the box appears in all three views. Right: after Generate, MedSAM segments the target (white) across the axial slices, so the result can be inspected from all three directions.",
     links: [
       { label: "GitHub", url: "https://github.com/sggithi/DICOM-Viewer-MedSAM" },
     ],
@@ -75,6 +77,7 @@ export const projects: Project[] = [
     thumb: `${BASE}/pictures/thumbs/livrecord.jpg`,
     duration: "Feb 2024 – Jun 2024",
     image: `${BASE}/pictures/SPARCS-enhanced.png`,
+    figureCaption: "LivRecord's interface. Top: the user flow. The user starts a Life Story and meets Bomi, the AI storytelling guide. Bomi asks a memory prompt, the user records a spoken answer, and Bomi follows up on what they shared. Bottom: answers become autobiography pages organized by life stage (childhood, teenage years, early adulthood), and the user can choose a paper style for the pages.",
     links: [
       { label: "Demo", url: `${BASE}/videos/LivRecord.mp4` },
     ],
@@ -116,6 +119,7 @@ export const projects: Project[] = [
     thumb: `${BASE}/pictures/thumbs/paranmanjang.jpg`,
     duration: "2023",
     image: `${BASE}/pictures/projects/paranmanjang/paranmanjang-backlogic.png`,
+    figureCaption: "Paranmanjang's backend. Top: saving a bookmark crawls the page text, summarizes it with GPT-3.5-turbo, and embeds the summary with text-embedding-3-large; vectors go to Pinecone and source metadata to MySQL. Bottom: while the user writes, the system extracts keywords from the draft, embeds them, and retrieves the most related saved articles to show beside the draft. Separate endpoints list newest, frequently used, and forgotten bookmarks.",
     links: [
       { label: "GitHub", url: "https://github.com/Paranmanjang/Frontend" },
     ],
@@ -176,6 +180,7 @@ export const projects: Project[] = [
     thumb: `${BASE}/pictures/thumbs/upstage-consultation.jpg`,
     duration: "Apr 2024 – Jun 2024",
     image: `${BASE}/pictures/upstage2.png`,
+    figureCaption: "The relationship-mediator prototype. Left: from the uploaded chat history, the system analyzes the other person's personality, relationship progress, preferences, and contact frequency. Right: the user asks a question about the relationship, and two agents with different perspectives, The Optimist and The Analyst, each respond.",
     links: [],
   },
 ];
