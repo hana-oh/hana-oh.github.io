@@ -186,7 +186,7 @@ const PublicationCard: React.FC<{ pub: Publication }> = ({ pub }) => {
         </span>
         <span className="pub-card__meta">
           <span className="pub-card__venue">{pub.venue}</span>
-          {pub.bestPaper && <span className="pub-card__award">🏆 Best Paper</span>}
+          {pub.bestPaper && <span className="pub-card__award">Best Paper</span>}
         </span>
         <span className="pub-card__title">{pub.title}</span>
         <AuthorList className="pub-card__authors" authors={pub.authors} coFirst={pub.coFirstAuthors} />
