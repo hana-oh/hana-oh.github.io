@@ -1,14 +1,14 @@
 {
   "name": "Hana Oh",
   "affiliation": "<p>M.S. Student, Intelligence and Information<br>Seoul National University</p>",
-  "bio": "<p>My research interest is in understanding how AI systems influence human thinking and decision-making, and in building systems that empower users to maintain agency in their own thinking.</p><p>I have conducted research to mitigate the harms of AI, including its potential to replace our cognitive processes and erode trust in the authenticity of online content. One approach used AI tools to raise cybersecurity awareness by placing participants in deepfake scenarios created with their faces and voices (<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://dl.acm.org/doi/10.1145/3772318.3791492\">CHI26</a>). Another gave writers control over their writing by making its tone visible and adjustable in the writing interface (<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://dl.acm.org/doi/10.1145/3830397.3841808\">UIST26 Poster</a>).</p><p>Across these projects, I strengthened my ability to:</p><ol><li><p>Turn societal problems into research questions and develop possible solutions.</p></li><li><p>Understand how differently people process information and recognize the need to tailor systems to individual users.</p></li><li><p>Build systems and evaluate them through mixed-methods studies.</p></li></ol><p>I want to deepen my research into how AI influences human thinking and decision-making and develop solutions that address its effects on users.</p>",
+  "bio": "<p>I study <strong>human-AI interaction</strong> in two strands:</p><ul><li><p><strong>Understanding</strong> how AI systems shape the way people think and make decisions.</p></li><li><p><strong>Building</strong> systems that help people keep agency in their own thinking.</p></li></ul><p></p>",
   "researchIntro": "<p>Human-centered AI systems for <strong>writing</strong>, <strong>learning</strong>, and <strong>online safety</strong>, evaluated with the real users. </p>",
   "news": [
     {
-      "date": "Sep 2026",
-      "icon": "research-paper",
-      "title": "ToneCanvas accepted to UIST 2026",
-      "html": "<p>Our poster on painting character tone for narrative consistency will appear at UIST 2026 in Detroit.</p>"
+      "date": "Nov 2026",
+      "icon": "conference-talk",
+      "title": "Presented ToneCanvas at UIST 2026 in Detroit",
+      "html": "<p>Our poster on painting character tone for narrative consistency.</p>"
     },
     {
       "date": "Summer 2026",
@@ -47,13 +47,7 @@
       "html": "<p>Spent the summer at UC Berkeley through the SNU in Silicon Valley Program.</p>"
     }
   ],
-  "upcoming": [
-    {
-      "date": "Nov 2026",
-      "icon": "conference-talk",
-      "text": "ToneCanvas poster at UIST 2026, Detroit"
-    }
-  ],
+  "upcoming": [],
   "honors": [
     {
       "year": "2026",
@@ -87,11 +81,5 @@
       "degree": "B.S., Computer Science and Engineering",
       "school": "Seoul National University"
     }
-  ],
-  "interests": [
-    "Human-AI Interaction",
-    "LLM Agent Memory",
-    "Personalized AI",
-    "AI in Education"
   ]
 }

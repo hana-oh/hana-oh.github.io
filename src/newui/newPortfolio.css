@@ -3517,3 +3517,35 @@ body,
   .pub-card__tldr,
   .pub-card__tags { grid-column: 1 / -1; margin-top: 0.3rem; }
 }
+
+/* "All" toggle on Honors: a button styled like the "All →" links. */
+.home-sec__more--button { background: none; border: 0; padding: 0; cursor: pointer; }
+
+/* ===== COMPACT HERO =====
+   Portrait on the left, with name, affiliation, the short bio and a row of
+   contact links beside it, so the hero is only as tall as the portrait. */
+@media (min-width: 641px) {
+  .home-hero {
+    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-areas:
+      "img id"
+      "img bio"
+      "img links";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 2rem;
+    align-items: start;
+  }
+  .home-hero__side { display: contents; }
+  .home-hero__img { grid-area: img; width: 150px; margin-top: 0.2rem; }
+  .home-hero__id { margin-bottom: 0.6rem; }
+  .home-hero__links {
+    grid-area: links;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    margin-top: 0.9rem;
+    padding: 0;
+    border-top: 0;
+    font-size: 0.9rem;
+  }
+}

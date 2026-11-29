@@ -12,8 +12,8 @@ const LINKS = [
   { label: 'LinkedIn', href: 'https://linkedin.com/in/hana-oh-921945290/', icon: 'linkedin', event: 'social_click', external: true },
 ];
 
-// Top of the homepage: name, affiliation, and bio with its three points on the
-// left; the portrait with contact links under it on the right. On phones the
+// Top of the homepage: the portrait on the left; name, affiliation, the short
+// bio, and a row of contact links beside it. On phones the
 // portrait sits next to the name and the links run in one row.
 // Bio text lives in src/content/home.json; under `npm start` it is editable in place.
 export const HomeHero: React.FC = () => (
